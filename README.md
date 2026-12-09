@@ -220,6 +220,23 @@ E = p + 127 = 3 + 127 = 130_{10} = 10000010_2
 Забезпечення коректної компіляції: компілятор заздалегідь дізнається про типи аргументів і значень, що повертаються функціями, ще до того, як зустріне їхню повну реалізацію, що дозволяє перевіряти правильність викликів у різних файлах проєкту.
 
 <img width="1080" height="198" alt="photo_2026-12-09_12-39-43" src="https://github.com/user-attachments/assets/75f178b5-83ed-4a44-8889-254eb08d2c03" />
+
+Розвязання: Завдання 10
+
+<img width="1280" height="535" alt="photo_2026-12-09_13-55-51" src="https://github.com/user-attachments/assets/cd461164-8ed8-4401-a57a-5c24bc4975e1" />
+
 <img width="1080" height="198" alt="photo_2026-12-09_12-39-47" src="https://github.com/user-attachments/assets/ecda831d-d56f-40af-9188-f2dc5c5ffb36" />
+
+Розвязання: Завдання 11
+
+<img width="1280" height="331" alt="photo_2026-12-09_13-55-57" src="https://github.com/user-attachments/assets/3d29f9a9-271e-496f-bd31-3e98868035f5" />
+
 <img width="1080" height="292" alt="photo_2026-12-09_12-39-52" src="https://github.com/user-attachments/assets/e8eee5f1-7fab-4303-9611-72599f1f6add" />
+
+Розвязання: Завдання 12
+
+<img width="1280" height="491" alt="photo_2026-12-09_13-56-13" src="https://github.com/user-attachments/assets/bd4b12bb-97f6-4f89-9d38-c3aaf407551b" />
+<img width="1280" height="583" alt="photo_2026-12-09_13-56-10" src="https://github.com/user-attachments/assets/f6930950-53ba-440d-8d8e-b8c9003c3d73" />
+<img width="1280" height="495" alt="photo_2026-12-09_13-56-02" src="https://github.com/user-attachments/assets/8f1777fb-ec22-42c7-8a70-caf8f7c0631d" />
+
 # MKR_Variant_1
