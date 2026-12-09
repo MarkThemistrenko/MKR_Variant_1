@@ -33,6 +33,32 @@ arr[1][3] = 8 / 2 = 4
 
 Відповідь: res=4
 <img width="1080" height="627" alt="photo_2026-12-09_12-38-49" src="https://github.com/user-attachments/assets/19a5513c-6287-465e-a619-0bfc11939025" />
+Початкові значення змінних:
+
+a = 1
+
+b = 0
+
+Перша умова if ( a > 5 ):
+
+Перевіряємо: 1 > 5 — хибно.
+
+Переходимо у гілку else, де знаходиться наступний оператор if ( a < 3 ).
+
+Вкладена умова if ( a < 3 ):
+
+Перевіряємо: 1 < 3 — істинно.
+
+Виконується присвоювання: b = 3.
+
+Наступна умова if ( a < 2 ):
+
+Перевіряємо: 1 < 2 — істинно.
+
+Значення змінної перезаписується: b = 2.
+
+Виведення результату:
+Функція printf("b=%d", b); виведе b=2.
 <img width="1080" height="767" alt="photo_2026-12-09_12-38-54" src="https://github.com/user-attachments/assets/34f4a4ed-10f6-4615-9d37-37a0eec73416" />
 <img width="1080" height="742" alt="photo_2026-12-09_12-39-01" src="https://github.com/user-attachments/assets/153bea5a-17c3-4681-a728-f89f0320f87f" />
 <img width="1080" height="213" alt="photo_2026-12-09_12-39-08" src="https://github.com/user-attachments/assets/71f7e97d-ec2a-4a3d-9753-7e71de1b7711" />
